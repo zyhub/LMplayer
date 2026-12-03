@@ -1,0 +1,35 @@
+LMPlayer Proprietary License
+Copyright (c) 2026 Zhou (zyhub). All Rights Reserved.
+
+1. Scope
+Starting from version 2.0.0, the LMPlayer Android application (including its
+source code, binary packages, UI assets, audio DSP configuration, and protocol
+integration logic) is proprietary closed-source software.
+
+2. Permitted Use
+Personal, non-commercial download, installation, and lawful use of official
+release binaries distributed via https://github.com/zyhub/LMplayer are
+permitted free of charge.
+
+3. Restrictions
+Without prior written permission from the copyright holder, you may not:
+- Copy, redistribute, resell, or repackage the application binaries under
+  another name or for commercial distribution;
+- Decompile, reverse engineer, or extract proprietary source code except to
+  the extent expressly permitted by applicable law;
+- Remove or obscure copyright notices, legal disclaimers, or third-party
+  open-source attribution notices.
+
+4. Historical Versions
+Prior releases (v1.x) published before v2.0.0 remain subject to the license
+terms under which those specific historical commits/releases were distributed.
+
+5. Third-Party Open-Source Components
+This software incorporates third-party open-source libraries governed by their
+respective licenses (Apache-2.0, BSD-3-Clause, and GPLv2 with Classpath
+Exception). See THIRD_PARTY_NOTICES.md for the full component inventory,
+copyright attributions, and applicable license texts.
+
+6. Disclaimer
+This software is provided "AS IS", without warranty of any kind, express or
+implied. The author does not host, provide, or distribute any media content.

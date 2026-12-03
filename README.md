@@ -1,80 +1,98 @@
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" height="96" alt="LMPlayer" />
+  <img src="assets/logo.png" width="96" height="96" alt="LMPlayer Logo" />
 </p>
 
 <h1 align="center">LMPlayer</h1>
 
-<p align="center">柠檬音乐服务端的 Android / iOS 手机客户端</p>
-
 <p align="center">
-  <a href="https://github.com/zyhub/LMplayer/releases">下载</a> ·
-  <a href="#ios-版">iOS 版</a> ·
-  <a href="https://github.com/jia070310/lemon-muisc">柠檬服务端</a> ·
-  <a href="https://github.com/zyhub/LMPlayer-tvcar">TV / 车机版</a> ·
-  <a href="LICENSE">许可证</a>
+  <strong>纯净的本地高保真音频与标准 Subsonic / OpenSubsonic 个人媒体库播放器（Android 手机 / 平板）</strong>
 </p>
 
-## 简介
-
-LMPlayer 是 [柠檬音乐服务端（lemon-muisc）](https://github.com/jia070310/lemon-muisc) 的客户端，需要连接使用者自己部署的柠檬服务端使用。曲库、歌单、收藏、在线检索与推荐均由服务端提供，客户端本身不内置任何曲库。同时支持扫描播放本机已有的音乐文件。
-
-## 功能
-
-- **液态玻璃界面**：顶栏、底栏、悬浮条与弹窗统一玻璃风格，首次安装按机型性能自动选择效果档位，横竖屏状态栏沉浸适配。
-- **播放页**：打开 / 收起可选「神奇效果」缩放动画或滑出动画；逐字歌词、竖屏现代与横屏专辑流两种布局，下载进度实时显示。
-- **歌手与专辑页**：「资料库 / 在线」左右切换，在线结果分批加载、分页显示，歌手页汇总专辑。
-- **歌单**：与服务端双向同步；支持多选加入、移出歌单，以及原位新建歌单。
-- **下载管理**：本机 / 服务器两种下载位置可选，按所选音质下载；下载时写入封面、标签与歌词，支持搜索与多选删除。
-- **本地播放加速**：服务器歌曲预匹配、歌词与封面竞速加载、已缓存歌曲直接播放，弱网下切歌更快。
-- **更多**：桌面小组件、播客、系统灵动岛 / 超级岛通知歌词、应用内检查更新。
-
-## 截图
-
-| 发现 | 资料库 | 播放页 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/01_discover.webp" width="260" alt="发现" /> | <img src="docs/screenshots/02_library.webp" width="260" alt="资料库" /> | <img src="docs/screenshots/03_player.webp" width="260" alt="播放页" /> |
-
 <p align="center">
-  <img src="docs/screenshots/04_player_landscape.webp" width="820" alt="横屏播放页 · 专辑流" /><br />
-  横屏播放页 · 专辑流
+  <a href="https://github.com/zyhub/LMplayer/releases/latest">
+    <img src="https://img.shields.io/badge/Release-v2.0.0-E53935?style=flat-square" alt="Release v2.0.0" />
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Android%206.0%2B-3DDC84?style=flat-square" alt="Android 6.0+" />
+  <img src="https://img.shields.io/badge/Protocol-Subsonic%20%2F%20OpenSubsonic-1976D2?style=flat-square" alt="Subsonic / OpenSubsonic" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-Proprietary-546E7A?style=flat-square" alt="Proprietary License" />
+  </a>
 </p>
 
-## 下载安装
+<p align="center">
+  <a href="https://github.com/zyhub/LMplayer/releases/latest">下载正式版 APK</a> ·
+  <a href="#从-v1x-老版本升级须知">老版本升级说明</a> ·
+  <a href="CHANGELOG.md">更新日志</a> ·
+  <a href="PRIVACY.md">隐私政策</a> ·
+  <a href="THIRD_PARTY_NOTICES.md">第三方开源声明</a> ·
+  <a href="https://github.com/zyhub/LMPlayer-tvcar">TV / 车机版</a>
+</p>
 
-在 [Releases](https://github.com/zyhub/LMplayer/releases) 下载最新的 `LMPlayer-<版本号>.apk`。
+---
 
-- 系统要求：Android 6.0 及以上
-- 支持架构：arm64-v8a、armeabi-v7a、x86_64
-- 安装包使用固定签名，新版本可直接覆盖安装
+## 产品定位与简介
 
-### iOS 版
+**LMPlayer v2.0** 是一款专注于高保真音频体验的 **纯本地音频播放** 与 **标准 Subsonic 1.16.1 / OpenSubsonic 个人私有音乐库客户端**（Android 手机 / 平板端）。
 
-- 在 [Releases](https://github.com/zyhub/LMplayer/releases) 下载对应的 `LMPlayer-iOS-<版本号>.ipa`
-- 支持系统：iOS 17.0 及以上（iPhone / iPad / Apple CarPlay）
-- 安装方式：支持自签工具、TrollStore（巨魔）或 LiveContainer 安装
+- **多平台个人服务端通用兼容**：全面遵循标准 Subsonic 1.16.1 / OpenSubsonic 开放协议与声明式扩展能力探测，可自由连接您自行部署的 **飞牛音乐（音桥）**、**柠檬音乐服务端**、**Navidrome**、**Gonic**、**Airsonic** 等个人媒体库。
+- **纯净合规架构**：客户端不内置、不存储、不分发任何版权音乐、歌词或封面内容，不包含任何商业平台接口抓取、请求头伪装或第三方脚本引擎，亦不申请「所有文件访问」高危权限。
 
-## 编译
+---
 
-环境：JDK 17、Android SDK（compileSdk 37）。
+## 核心特性（v2.0.0 正式版）
 
-```bash
-git clone https://github.com/zyhub/LMplayer.git
-cd LMplayer
-./gradlew :app:assembleDebug
-```
+- **标准 Subsonic / OpenSubsonic 协议深度适配**：支持 Token（MD5+Salt）、API Key（Bearer Header）与 Password 鉴权模式，自动探测服务端 OpenSubsonic 扩展能力（同步歌词、播客单集、心情/流派、每日推荐、播放排行等）并按能力优雅启用或降级。
+- **高保真本地与自建曲库播放**：基于 AndroidX Media3（ExoPlayer）音频内核，支持 FLAC、WAV、ALAC、APE、MP3、AAC、OGG 等格式；支持本机媒体库与 SAF 系统目录按需扫描、离线下载缓存（仅写入应用专属或用户显式授权目录）与多段 DSP 均衡器音效。
+- **现代液态玻璃视觉体系**：融合背景采样、细腻折射与流畅阻尼动效，支持深浅外观自动跟随、横竖屏自适应布局、逐字/同步歌词展示、桌面小组件与系统灵动岛 / 通知栏实时歌词。
+- **现代播客与网络电台体验**：统一现代卡片与全屏播放界面，支持订阅自建服务端播客、RSS 播客源管理及标准 HLS / 音频流网络电台收听与收藏。
+- **隐私安全优先**：服务器凭据采用 Android Keystore（AES-256-GCM）加密存储；应用内置首次启动/升级合规确认门禁，未获用户同意前零联网、零扫描；可选开源歌词库（LRCLIB）可在设置内一键开关。
 
-签名密钥不包含在本仓库中。编译 release 包需要自备签名文件，详见 `app/build.gradle.kts` 中的签名配置。
+---
 
-## 致谢
+## 下载与安装
 
-- [柠檬音乐服务端 lemon-muisc](https://github.com/jia070310/lemon-muisc)：本应用连接的服务端。
-- [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)（Apache-2.0）：应用的液态玻璃效果（背景采样、模糊与折射）基于该项目的 `backdrop` 与 `shapes` 库实现，底部导航的拖动阻尼动画参考了其示例代码。感谢作者的开源。
-- AndroidX Media3、Jetpack Compose、Room、OkHttp、Retrofit、Coil、quickjs-kt 等开源项目，各自遵循其开源许可证。
+前往本仓库 [**Releases 页面**](https://github.com/zyhub/LMplayer/releases/latest) 下载最新正式版安装包：
 
-## 免责声明
+- **安装包名称**：`LMPlayer-v2.0.0-release.apk`
+- **应用包名**：`com.lm.player`
+- **系统要求**：Android 6.0（API 23）及以上
+- **支持架构**：`arm64-v8a`、`armeabi-v7a`、`x86_64`
+- **签名延续**：沿用官方固定发布签名，支持直接覆盖安装升级；应用内「设置 → 关于 → 检查更新」将自动检测本仓库最新 Release。
 
-本项目仅供个人学习与技术研究，不提供、不存储、不分发任何音频、歌词或封面等版权内容，播放的内容均来自使用者自己部署的服务端或本机文件，相关版权归原权利人所有。请勿将本项目用于任何商业用途，并请支持正版音乐。完整条款见 [DISCLAIMER.md](DISCLAIMER.md)。
+> 如需电视、机顶盒或车载横屏版本，请前往 [**LMPlayer TV车机版（zyhub/LMPlayer-tvcar）**](https://github.com/zyhub/LMPlayer-tvcar)。
 
-## 许可证
+---
 
-[MIT](LICENSE) © 2026 Zhou (zyhub)
+## 从 v1.x 老版本升级须知
+
+`v2.0.0` 完成了底层合规架构重构，支持直接覆盖安装旧版 `v1.x`（沿用同包名与同发布签名）。首次启动 `v2.0.0` 时将自动完成以下安全过渡：
+
+1. **自动清理旧版登录状态与历史在线缓存**：为确保完全脱离旧版接口与过期在线缓存，应用会自动清空旧版服务器登录配置及纯在线缓存歌曲/歌单，并重置内存鉴权状态。
+2. **强制弹出合规与隐私条款确认**：升级后首次启动会弹出新版《隐私政策》与《用户协议与免责声明》，需您查阅并点击「同意并继续」后方可恢复联网与使用。
+3. **本机个人数据完好保留**：您本机扫描的音乐文件、已下载至本地的音频文件、本地自建歌单、DSP 均衡器配置、外观主题与缩放偏好均会完整保留。
+4. **重新连接个人服务端**：同意条款后，进入「设置 → 服务器管理」，使用标准 Subsonic / OpenSubsonic 地址及凭据重新添加您的个人媒体服务器即可恢复在线同步。
+
+---
+
+## 服务端兼容性
+
+| 个人媒体服务端 | 协议支持 | 鉴权方式 |
+| :--- | :--- | :--- |
+| **飞牛音乐（音桥）** | Subsonic / OpenSubsonic | Token / API Key |
+| **柠檬音乐服务端** | Subsonic / OpenSubsonic + 扩展探测 | Token / API Key |
+| **Navidrome** | Subsonic 1.16.1 / OpenSubsonic | Token / Password |
+| **Gonic / Airsonic / Lightweight Subsonic** | Subsonic 1.16.1 | Token / Password |
+
+---
+
+## 隐私、合规与开源致谢
+
+- **隐私与权限说明**：本应用不运营中心化用户服务器，不收集任何个人隐私或统计追踪数据，详情请参阅 [**PRIVACY.md**](PRIVACY.md)。
+- **第三方开源组件致谢**：本应用在构建与运行过程中使用了 AndroidLiquidGlass（Apache-2.0）、AndroidX & Jetpack Compose、Media3、Room、OkHttp、Retrofit、Gson、Coil、Conscrypt、Android Core Library Desugaring 等优秀开源组件。完整依赖清单、版权归属、修改声明及许可证说明请参阅 [**THIRD_PARTY_NOTICES.md**](THIRD_PARTY_NOTICES.md)。
+
+---
+
+## 免责声明与许可说明
+
+1. **技术中立与版权声明**：LMPlayer 仅作为纯本地音频播放与标准 Subsonic / OpenSubsonic 个人媒体库客户端软件，不提供、不存储、不代理亦不分发任何版权媒体内容。请确保您播放的本地音频及接入的自建服务端资源均具备合法来源并遵守当地法律法规。
+2. **分发许可**：自 `v2.0.0` 正式版起，LMPlayer 采用专有闭源许可（`All Rights Reserved`）以官方二进制安装包形式免费向个人用户发布，本仓库作为官方正式发布页与更新渠道使用（不含闭源业务源代码）。详见 [**LICENSE**](LICENSE)。
