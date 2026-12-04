@@ -56,5 +56,6 @@ LMPlayer 是一款用于 Android 手机与平板的本地音乐和个人媒体�
 ## 说明与许可
 
 - 本软件仅用于播放本机音频及连接使用者自行部署的个人媒体库，不提供、不存储也不分发任何版权内容。
+- 本软件为独立第三方客户端，与飞牛（fnOS / 飞牛音乐 / FN Connect）及各开源音乐服务端项目均无官方隶属或授权关系，相关名称仅用于说明连接兼容性。
 - 隐私与权限说明见 [PRIVACY.md](PRIVACY.md)；第三方开源组件及许可证清单（含 `Kyant0/AndroidLiquidGlass` 等致谢）见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 自 `v2.0.0` 起采用专有闭源许可（个人可免费下载使用），本仓库仅作安装包发布与更新渠道，详见 [LICENSE](LICENSE)。
