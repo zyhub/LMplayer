@@ -38,7 +38,7 @@ LMPlayer 是一款用于 Android 手机与平板的本地音乐和个人媒体�
 ## 功能
 
 - **液态玻璃界面**：底栏、悬浮播控条与弹出菜单统一半透明玻璃风格，支持跟随系统深浅色与按机型调节效果档位。
-- **横竖屏播放页**：竖屏提供黑胶唱片与全屏歌词切换，横屏支持拟真唱臂黑胶叠碟和 3D 专辑流视图，支持逐字歌词。
+- **横竖屏播放页**：竖屏提供黑胶唱片与全屏歌词切换，横屏支持拟真唱臂黑胶叠碟和 3D 专辑流视图，支持逐字歌词与曲目 MV 播放。
 - **飞牛音乐原生直连**：无需安装音桥插件，支持局域网 / 域名直连及 **FN Connect（FN ID）** 远程访问飞牛 NAS 音乐库，支持局域网自动发现、原音质播放、离线缓存、歌词以及歌单与收藏双向同步。
 - **多平台自建服务端**：兼容标准 Subsonic / OpenSubsonic 服务端，支持 Token、API Key、Password 鉴权与局域网手动扫描，自动探测服务端扩展（每日推荐、最新/最常播放专辑、歌单与收藏双向同步等）。
 - **本地音乐与音效**：支持 FLAC / WAV / ALAC / APE / MP3 等格式、本机音频及 SAF 目录按需扫描、离线下载缓存和多段 DSP 均衡器。
@@ -47,7 +47,7 @@ LMPlayer 是一款用于 Android 手机与平板的本地音乐和个人媒体�
 
 ## 下载与升级
 
-在 [Releases](https://github.com/zyhub/LMplayer/releases/latest) 下载最新的 `LMPlayer-v2.1.1-release.apk` 直接安装即可。
+在 [Releases](https://github.com/zyhub/LMplayer/releases/latest) 下载最新的 `LMPlayer-v2.1.2-release.apk` 直接安装即可。
 
 - 系统要求：Android 6.0 及以上（`arm64-v8a` / `armeabi-v7a` / `x86_64`）
 - 应用包名：`com.lm.player`（固定签名，新版本可直接覆盖安装）
