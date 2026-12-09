@@ -1,6 +1,6 @@
 # Third-Party Open-Source Software Notices — LMPlayer (Android Mobile / Tablet)
 
-**Application**: LMPlayer (`com.lm.player`) — Version `2.1.3`
+**Application**: LMPlayer (`com.lm.player`) — Version `2.1.4`
 **Copyright**: Copyright (c) 2026 Zhou (zyhub). All Rights Reserved.
 
 LMPlayer v2.0.0 is proprietary closed-source software. It incorporates the following third-party open-source libraries, whose copyrights, attributions, modification notices, and license terms are acknowledged below.
