@@ -1,13 +1,13 @@
 # Third-Party Open-Source Software Notices — LMPlayer (Android Mobile / Tablet)
 
-**Application**: LMPlayer (`com.lm.player`) — Version `2.1.5`
+**Application**: LMPlayer (`com.lm.player`) — Version `2.1.6`
 **Copyright**: Copyright (c) 2026 Zhou (zyhub). All Rights Reserved.
 
 LMPlayer v2.0.0 is proprietary closed-source software. It incorporates the following third-party open-source libraries, whose copyrights, attributions, modification notices, and license terms are acknowledged below.
 
 ---
 
-## 1. Audited Runtime & Build-Linked Dependency Inventory (202 Resolved Artifacts)
+## 1. Audited Runtime & Build-Linked Dependency Inventory (203 Resolved Artifacts)
 
 | Component / Group | Version(s) | Copyright / Maintainer | License | Notes / Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,6 +23,7 @@ LMPlayer v2.0.0 is proprietary closed-source software. It incorporates the follo
 | **Guava Android** | `32.1.3-android` | The Guava Authors / Google LLC | Apache-2.0 | https://github.com/google/guava |
 | **Coil Compose** (`io.coil-kt:coil-compose`) | `2.6.0` | Coil Contributors | Apache-2.0 | https://github.com/coil-kt/coil |
 | **Conscrypt Android** (`org.conscrypt:conscrypt-android`, includes `libconscrypt_jni.so`) | `2.5.2` | The Android Open Source Project | Apache-2.0 | https://github.com/google/conscrypt (bundles BoringSSL / OpenSSL-derived crypto; see Conscrypt NOTICE) |
+| **ZXing Core** (`com.google.zxing:core`) | `3.5.3` | ZXing Authors | Apache-2.0 | https://github.com/zxing/zxing (local offline QR code decoding) |
 | **Accompanist Drawable Painter** | `0.32.0` | Google LLC | Apache-2.0 | https://github.com/google/accompanist |
 | **JSpecify Annotations** | `1.0.0` | JSpecify Contributors | Apache-2.0 | https://github.com/jspecify/jspecify |
 | **Core Library Desugaring (`com.android.tools:desugar_jdk_libs`)** | `2.1.5` | Google LLC & Oracle | GPL-2.0 with Classpath Exception | https://github.com/google/desugar_jdk_libs |

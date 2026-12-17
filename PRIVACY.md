@@ -1,6 +1,6 @@
 # LMPlayer 隐私政策与权限说明
 
-**生效与更新日期**：2026 年 12 月 3 日
+**生效与更新日期**：2026 年 12 月 17 日
 **适用应用**：LMPlayer Android 手机 / 平板版（`com.lm.player`）
 
 ---
@@ -23,6 +23,7 @@ LMPlayer 是一款本地高保真音频播放与标准 Subsonic / OpenSubsonic �
 - `READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE`（仅 Android 12 及以下）：扫描与播放本机已有音频文件。本应用**不申请** `MANAGE_EXTERNAL_STORAGE`（所有文件访问）高危权限。
 - `INTERNET` / `ACCESS_NETWORK_STATE` / `ACCESS_WIFI_STATE` / `CHANGE_WIFI_MULTICAST_STATE`：连接用户自建的 Subsonic / OpenSubsonic 服务器及局域网 DLNA / AirPlay 音频投屏。
 - `POST_NOTIFICATIONS` / `FOREGROUND_SERVICE_MEDIA_PLAYBACK`：用于在锁屏与通知栏提供媒体播放控制。
+- `CAMERA`（可选，按需申请）：仅在您主动使用内置「扫一扫」识别大屏登录二维码或点歌二维码时调用相机进行本机离线解码，不会录制、保存或上传任何画面与图像。
 - `SYSTEM_ALERT_WINDOW`（可选）：仅在您主动启用后台悬浮胶囊歌词时申请。
 - `REQUEST_INSTALL_PACKAGES`（可选）：仅在您主动确认下载并安装官方更新包时由系统调起安装器。
 

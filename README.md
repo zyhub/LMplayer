@@ -43,11 +43,12 @@ LMPlayer 是一款用于 Android 手机与平板的本地音乐和个人媒体�
 - **多平台自建服务端**：兼容标准 Subsonic / OpenSubsonic 服务端，支持 Token、API Key、Password 鉴权与局域网手动扫描，自动探测服务端扩展（每日推荐、最新/最常播放专辑、歌单与收藏双向同步等）。
 - **本地音乐与音效**：支持 FLAC / WAV / ALAC / APE / MP3 等格式、本机音频及 SAF 目录按需扫描、离线下载缓存和多段 DSP 均衡器。
 - **播客与网络电台**：支持 RSS 播客订阅管理、收听进度记忆以及 HLS 网络电台直播与收藏。
+- **跨端扫码联动与大屏遥控**：内置离线扫一扫，支持为 TV / 车机端扫码登录或 6 位配对码一键授权；支持手机端液态玻璃原生大屏遥控器，同账号同局域网下可通过顶部扫一扫入口免授权一键直控大屏播放与点歌。
 - **小组件与系统联动**：支持桌面播控 / 歌单 / 榜单小组件、后台悬浮胶囊（灵动岛）实时歌词、局域网投屏以及应用内检查更新。
 
 ## 下载与升级
 
-在 [Releases](https://github.com/zyhub/LMplayer/releases/latest) 下载最新的 `LMPlayer-v2.1.5-release.apk` 直接安装即可。
+在 [Releases](https://github.com/zyhub/LMplayer/releases/latest) 下载最新的 `LMPlayer-v2.1.6-release.apk` 直接安装即可。
 
 - 系统要求：Android 6.0 及以上（`arm64-v8a` / `armeabi-v7a` / `x86_64`）
 - 应用包名：`com.lm.player`（固定签名，新版本可直接覆盖安装）
